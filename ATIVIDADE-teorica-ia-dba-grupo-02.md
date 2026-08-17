@@ -1,9 +1,12 @@
 # Atividade Teórica: Usuários Especialistas, IA e Distribuição Segura de Dados
 
 **Aluno(s):** Thallis Gabriel
+
 **Turma:** Banco de Dados 2026
+
 **Data:** 17/08/2026
-**Repositório Git:** Ainda não criado
+
+**Repositório do Git:** https://github.com/thallisvital80/atividade-bd
 
 ## Resumo Executivo
 
@@ -74,9 +77,13 @@ Em uma empresa de vendas, os usuários especialistas podem utilizar IA para gera
 
 ## 3. Referências
 https://www.postgresql.org/docs/
+
 https://www.postgresql.org/docs/current/user-manag.html
+
 https://www.postgresql.org/docs/current/ddl-rowsecurity.html
+
 https://www.postgresql.org/docs/current/sql-createview.html
+
 https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm
 
 ## 4. Conclusões
@@ -85,3 +92,4 @@ Com este trabalho, podemos entender que o uso de IA facilita a criação de cons
 O DBA tem um papel importante nesse processo, garantindo a segurança, a integridade e o bom funcionamento do banco. Assim, a IA pode ser utilizada de forma útil sem comprometer a segurança dos dados.
 
 ## Link do Repositório Git
+https://github.com/thallisvital80/atividade-bd
